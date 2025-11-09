@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+a {
+  @apply text-primary-400 hover:text-primary-300;
+}
+
+.container-max {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.glass-panel {
+  @apply bg-slate-900/60 backdrop-blur-lg border border-slate-700/60 rounded-3xl shadow-glass;
+}
+
+.section-title {
+  @apply text-xl font-semibold tracking-tight text-primary-200 mb-3;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-primary-500/20 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary-200;
+}
+
+.button {
+  @apply inline-flex items-center justify-center rounded-full bg-primary-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-primary-400 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.input {
+  @apply w-full rounded-2xl border border-slate-700/80 bg-slate-950/60 px-4 py-3 text-sm text-slate-100 focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/40;
+}
+
+.card {
+  @apply glass-panel p-6 space-y-4;
+}
+
+.section-grid {
+  @apply grid gap-6 lg:grid-cols-2;
+}
+
+.chat-scroll {
+  @apply max-h-72 space-y-3 overflow-y-auto pr-2;
+}
+
+.tag {
+  @apply inline-flex items-center rounded-full bg-slate-800/80 px-2.5 py-0.5 text-[0.65rem] font-medium uppercase tracking-wide text-slate-200;
+}
+
+.table-scroll {
+  @apply max-h-80 overflow-auto rounded-2xl border border-slate-700/70;
+}
+
+.table {
+  @apply min-w-full divide-y divide-slate-800 text-sm;
+}
+
+.table thead {
+  @apply bg-slate-900/70;
+}
+
+.table th,
+.table td {
+  @apply px-4 py-3 text-left align-top;
+}
+
+.table tbody tr:nth-child(odd) {
+  @apply bg-slate-900/30;
+}
+
+.table tbody tr:nth-child(even) {
+  @apply bg-slate-900/10;
+}
